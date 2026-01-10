@@ -4,7 +4,6 @@
 A backend service inspired by Airbnb, built with **Kotlin** and the **Ktor** web framework.  
 This project is part of my GitHub portfolio and demonstrates backend system design, RESTful API development, authentication, database modeling, and scalable architecture using modern Kotlin tooling.
 
----
 
 ## Project Overview
 
@@ -14,7 +13,6 @@ It focuses on **clean architecture**, **scalability**, and **maintainable code**
 > **Disclaimer**:  
 > This is a personal educational project and is **not affiliated with or endorsed by Airbnb**.
 
----
 
 ## Tech Stack
 
@@ -30,7 +28,6 @@ It focuses on **clean architecture**, **scalability**, and **maintainable code**
 - **Containerization:** Docker (optional)
 - **API Style:** RESTful APIs
 
----
 
 ## Core Features
 
@@ -60,7 +57,6 @@ It focuses on **clean architecture**, **scalability**, and **maintainable code**
 - Proper HTTP status codes
 - Consistent request/response models
 
----
 
 ## Architecture
 
